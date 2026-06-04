@@ -1,0 +1,32 @@
+# Зависимости (восстанавливаются командой npm install)
+node_modules/
+
+# Результат сборки (создаётся командой npm run build)
+dist/
+
+# Внутренние заметки по планированию — не нужны в репозитории
+docs/
+
+# Временные файлы и логи
+.codex-temp/
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Переменные окружения и секреты
+.env
+.env.local
+.env.*.local
+
+# Системные файлы операционной системы
+.DS_Store
+Thumbs.db
+
+# Файлы редакторов и IDE
+.vscode/
+.idea/
+*.suo
+*.sln
+*.swp
